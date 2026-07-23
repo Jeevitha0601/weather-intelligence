@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Modern Weather Intelligence dashboard with global city search, 7-day forecast, interactive temperature charts, and smart weather recommendations using Open-Meteo public APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
